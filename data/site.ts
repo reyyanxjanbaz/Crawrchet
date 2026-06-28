@@ -168,6 +168,8 @@ export const ownerStory = {
     "Crawrchet began as a small table covered in yarn scraps, half-finished flowers, and a stubborn belief that useful things can still feel personal.",
   body:
     "Every piece starts with a conversation: the color someone keeps saving, the gift they want to feel remembered, the little detail that would make an everyday object softer. The studio works slowly on purpose. Bags are reinforced where hands pull, plushies are embroidered for safety, and wearables are tested for comfort before they leave the basket.",
+  pullQuote:
+    "I want people to hold something I made and feel the hours in it — not as weight, but as warmth.",
   closing:
     "The goal is not to look factory-perfect. The goal is to make crochet that feels alive: textured, expressive, useful, and unmistakably made by a person who cared.",
 };
@@ -188,4 +190,6 @@ export const customerNotes = [
   "Tiny pocket pal packed into a birthday box.",
   "Lavender bouquet brightening a bedside shelf.",
   "Coaster set turning coffee breaks into a ritual.",
+  "Baby cardigan gifted for a first birthday shoot.",
+  "Strawberry pouch tucked into a thank-you basket.",
 ];
